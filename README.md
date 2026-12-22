@@ -272,37 +272,35 @@ This package is distributed under the European Union Public License
 
 ## Citation
 
-If you use this package, please cite both the manuscript and the
-software:
-
-#### Manuscript
+If you use this package, please cite the following paper:
 
 Ainslie, K.E.C., M. Hooiveld, J. Wallinga. (2025). Estimation of the
 epidemiological characteristics of scabies. *Nature Communications*, 16,
 10524. <https://doi.org/10.1038/s41467-025-65544-y>
 
-#### Software
+You can also get this citation, including a BibTeX entry, from within R:
 
 ``` r
 citation("mitey")
-#> To cite package 'mitey' in publications use:
-#> 
-#>   Ainslie K (2025). _mitey: Serial Interval and Case Reproduction
-#>   Number Estimation_. https://github.com/kylieainslie/mitey,
-#>   https://kylieainslie.github.io/mitey/.
-#> 
+#> To cite mitey in publications, please use:
+#>
+#>   Ainslie, K.E.C., Hooiveld, M., Wallinga, J. (2025). Estimation of the
+#>   epidemiological characteristics of scabies. Nature Communications,
+#>   16, 10524. https://doi.org/10.1038/s41467-025-65544-y
+#>
 #> A BibTeX entry for LaTeX users is
-#> 
-#>   @Manual{,
-#>     title = {mitey: Serial Interval and Case Reproduction Number Estimation},
-#>     author = {Kylie Ainslie},
+#>
+#>   @Article{,
+#>     title = {Estimation of the epidemiological characteristics of scabies},
+#>     author = {Kylie E. C. Ainslie and M. Hooiveld and J. Wallinga},
 #>     year = {2025},
-#>     note = {https://github.com/kylieainslie/mitey,
-#> https://kylieainslie.github.io/mitey/},
+#>     journal = {Nature Communications},
+#>     volume = {16},
+#>     pages = {10524},
+#>     doi = {10.1038/s41467-025-65544-y},
+#>     url = {https://doi.org/10.1038/s41467-025-65544-y},
 #>   }
 ```
-
-#### Other
 
 For reference, here are the original methodological papers:
 

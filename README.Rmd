@@ -210,17 +210,16 @@ This package is distributed under the European Union Public License (EUPL) v1.2.
 
 ## Citation
 
-If you use this package, please cite both the manuscript and the software:
+If you use this package, please cite the following paper:
 
-#### Manuscript
 Ainslie, K.E.C., M. Hooiveld, J. Wallinga. (2025). Estimation of the epidemiological characteristics of scabies. *Nature Communications*, 16, 10524. https://doi.org/10.1038/s41467-025-65544-y
 
-#### Software
+You can also get this citation, including a BibTeX entry, from within R:
+
 ```{r}
 citation("mitey")
 ```
 
-#### Other
 For reference, here are the original methodological papers:
 
 - Vink et al. (2014). Serial intervals of respiratory infectious diseases: A systematic review and analysis. American Journal of Epidemiology, 180(9), 865-875.
