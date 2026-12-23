@@ -1,16 +1,6 @@
 citHeader("To cite mitey in publications, please use:")
 
 bibentry(
-  bibtype = "Manual",
-  title = "mitey: Serial Interval and Case Reproduction Number Estimation",
-  author = person("Kylie", "Ainslie", role = c("aut", "cre")),
-  year = "2025",
-  note = "R package version 0.2.0",
-  url = "https://github.com/kylieainslie/mitey",
-  doi = "10.5281/zenodo.15446456"
-)
-
-bibentry(
   bibtype = "Article",
   title = "Estimation of the epidemiological characteristics of scabies",
   author = c(
@@ -30,5 +20,3 @@ bibentry(
     "Nature Communications, 16, 10524. https://doi.org/10.1038/s41467-025-65544-y"
   )
 )
-
-citFooter("Please cite both the software and the methodology paper when using this package.")
